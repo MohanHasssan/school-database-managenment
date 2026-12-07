@@ -1,1 +1,1 @@
-# school-database-managenment
+Aar wakaase soo qayba 😂
